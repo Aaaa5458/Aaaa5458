@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0f2a4a,70:155e75,100:0ea5e9&height=240&section=header&text=Aaaa5458&fontSize=80&fontColor=ffffff&fontAlignY=36&desc=✨%20一路有光%20·%20所遇皆星河%20✨&descAlignY=56&descSize=22&animation=fadeIn" width="100%" />
 
+<img src="assets/whale-girl.svg" width="250" alt="蓝发鲸鱼娘" />
+
 <a href="https://github.com/Aaaa5458">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2400&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=🌠+把想法做成能打开的页面;🕯️+光遇同人+%2F+节日祝福+%2F+实用工具;🚀+想到就动手，做了就上线" alt="Typing SVG" />
 </a>
