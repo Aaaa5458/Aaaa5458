@@ -1,0 +1,33 @@
+姓名：生成贡献Snake
+
+在……之上:
+编辑器: 计划表:
+    - 克朗: "0 0 * * *"
+  workflow_dispatch:
+  推:
+    分支机构:
+-主要
+
+权限:
+  内容:写作
+
+招聘:
+  生成:
+    连续的: 优酷最新版本
+    timeout-minutes: 10
+    步骤:
+      - 姓名：生成蛇动画        和……一起:
+        uses美国
+        和……一起:
+          GitHub用户名：Aaaa5458输出:
+          输出: |
+编辑器: 
+Dist/github-贡献-网格-蛇-暗。SVG？调色板=github-暗
+
+      - 姓名：推送到输出分支
+        uses通过一个新的平台,
+        和……一起:
+          target_branch：输出
+          建置目录(_D)：dist
+        env:
+          GitHub_TOKEN：${{secrets.GITHUB_TOKEN}}
